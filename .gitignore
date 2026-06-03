@@ -1,0 +1,106 @@
+# =========================
+# Build directories
+# =========================
+
+build/
+cmake-build-debug/
+cmake-build-release/
+out/
+
+# =========================
+# CMake
+# =========================
+
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# =========================
+# Executables
+# =========================
+
+*.out
+*.exe
+*.app
+
+# Nuestro binario
+drone_simulator
+
+# =========================
+# Object files
+# =========================
+
+*.o
+*.obj
+*.so
+*.a
+*.lib
+*.dll
+*.dylib
+
+# =========================
+# Logs
+# =========================
+
+*.log
+
+# =========================
+# IDEs
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+# Qt Creator
+# =========================
+
+*.pro.user*
+
+# =========================
+# CLion
+# =========================
+
+cmake-build-*/
+
+# =========================
+# Vim
+# =========================
+
+*.swp
+*.swo
+*~
+
+# =========================
+# OS files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Coverage
+# =========================
+
+coverage/
+*.gcda
+*.gcno
+*.gcov
+
+# =========================
+# Profiling
+# =========================
+
+perf.data*
+callgrind.out.*
+massif.out.*
+
+# =========================
+# Future benchmarks
+# =========================
+
+benchmark_results/
