@@ -9,6 +9,7 @@ find_package(SFML 3 COMPONENTS Graphics Window System REQUIRED)
 
 add_executable(drone_simulator
     visualization/src/main.cpp
+    simulator-core/src/GridMap.cpp
 )
 
 target_include_directories(drone_simulator PRIVATE

@@ -3,6 +3,7 @@ drone_simulator: \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o \
   /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o \
   CMakeFiles/drone_simulator.dir/visualization/src/main.cpp.o \
+  CMakeFiles/drone_simulator.dir/simulator-core/src/GridMap.cpp.o \
   /usr/lib/x86_64-linux-gnu/libsfml-graphics.so.3.0.2 \
   /usr/lib/x86_64-linux-gnu/libsfml-window.so.3.0.2 \
   /usr/lib/x86_64-linux-gnu/libsfml-system.so.3.0.2 \
@@ -70,6 +71,8 @@ drone_simulator: \
 /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o:
 
 CMakeFiles/drone_simulator.dir/visualization/src/main.cpp.o:
+
+CMakeFiles/drone_simulator.dir/simulator-core/src/GridMap.cpp.o:
 
 /usr/lib/x86_64-linux-gnu/libsfml-graphics.so.3.0.2:
 

@@ -1,9 +1,34 @@
 #include <SFML/Graphics.hpp>
+#include <optional>
+#include "GridMap.hpp"
 
 int main()
 {
+    constexpr int cell_size = 32;
+    constexpr int map_width = 25;
+    constexpr int map_height = 18;
+
+    GridMap map(map_width, map_height);
+
+    // Static obstacles
+    for (int y = 3; y < 15; ++y)
+    {
+        map.set_obstacle({8, y});
+    }
+
+    for (int x = 12; x < 20; ++x)
+    {
+        map.set_obstacle({x, 10});
+    }
+
+    // Target
+    map.set_target({22, 15});
+
     sf::RenderWindow window(
-        sf::VideoMode({1000, 800}),
+        sf::VideoMode({
+            static_cast<unsigned int>(map_width * cell_size),
+            static_cast<unsigned int>(map_height * cell_size)
+        }),
         "Drone Swarm Simulator - Phase 1"
     );
 
@@ -19,7 +44,45 @@ int main()
             }
         }
 
-        window.clear(sf::Color(30, 30, 30));
+        window.clear(sf::Color(25, 25, 25));
+
+        for (int y = 0; y < map.get_height(); ++y)
+        {
+            for (int x = 0; x < map.get_width(); ++x)
+            {
+                sf::RectangleShape cell(
+                    sf::Vector2f(
+                        static_cast<float>(cell_size - 1),
+                        static_cast<float>(cell_size - 1)
+                    )
+                );
+
+                cell.setPosition(
+                    sf::Vector2f(
+                        static_cast<float>(x * cell_size),
+                        static_cast<float>(y * cell_size)
+                    )
+                );
+
+                CellType type = map.get_cell({x, y});
+
+                if (type == CellType::Empty)
+                {
+                    cell.setFillColor(sf::Color(220, 220, 220));
+                }
+                else if (type == CellType::Obstacle)
+                {
+                    cell.setFillColor(sf::Color(40, 40, 40));
+                }
+                else if (type == CellType::Target)
+                {
+                    cell.setFillColor(sf::Color(80, 200, 120));
+                }
+
+                window.draw(cell);
+            }
+        }
+
         window.display();
     }
 

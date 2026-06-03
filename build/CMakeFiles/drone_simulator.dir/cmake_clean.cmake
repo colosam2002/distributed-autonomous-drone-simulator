@@ -1,5 +1,7 @@
 file(REMOVE_RECURSE
   "CMakeFiles/drone_simulator.dir/link.d"
+  "CMakeFiles/drone_simulator.dir/simulator-core/src/GridMap.cpp.o"
+  "CMakeFiles/drone_simulator.dir/simulator-core/src/GridMap.cpp.o.d"
   "CMakeFiles/drone_simulator.dir/visualization/src/main.cpp.o"
   "CMakeFiles/drone_simulator.dir/visualization/src/main.cpp.o.d"
   "drone_simulator"
