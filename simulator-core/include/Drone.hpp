@@ -18,4 +18,6 @@ public:
     Velocity get_velocity() const;
     double get_battery_level() const;
     bool has_battery() const;
+
+    bool move_to(Position new_position);
 };

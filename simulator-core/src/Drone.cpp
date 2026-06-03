@@ -26,3 +26,21 @@ bool Drone::has_battery() const
 {
     return !battery.is_empty();
 }
+
+bool Drone::move_to(Position new_position)
+{
+    if (!has_battery())
+    {
+        return false;
+    }
+
+    vel = {
+        new_position.x - pos.x,
+        new_position.y - pos.y
+    };
+
+    pos = new_position;
+    battery.consume();
+
+    return true;
+}
