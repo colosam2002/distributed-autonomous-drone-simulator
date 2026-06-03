@@ -26,6 +26,7 @@ public:
     bool is_inside(Position pos) const;
     bool is_obstacle(Position pos) const;
     bool is_walkable(Position pos) const;
+    bool is_target(Position pos) const;
 
     CellType get_cell(Position pos) const;
 

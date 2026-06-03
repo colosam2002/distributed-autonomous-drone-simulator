@@ -70,3 +70,13 @@ void GridMap::set_target(Position pos)
         cells[pos.y][pos.x] = CellType::Target;
     }
 }
+
+bool GridMap::is_target(Position pos) const
+{
+    if (!is_inside(pos))
+    {
+        return false;
+    }
+
+    return cells[pos.y][pos.x] == CellType::Target;
+}
