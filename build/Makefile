@@ -201,6 +201,30 @@ simulator-core/src/GridMap.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/simulator-core/src/GridMap.cpp.s
 .PHONY : simulator-core/src/GridMap.cpp.s
 
+visualization/src/Renderer.o: visualization/src/Renderer.cpp.o
+.PHONY : visualization/src/Renderer.o
+
+# target to build an object file
+visualization/src/Renderer.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/visualization/src/Renderer.cpp.o
+.PHONY : visualization/src/Renderer.cpp.o
+
+visualization/src/Renderer.i: visualization/src/Renderer.cpp.i
+.PHONY : visualization/src/Renderer.i
+
+# target to preprocess a source file
+visualization/src/Renderer.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/visualization/src/Renderer.cpp.i
+.PHONY : visualization/src/Renderer.cpp.i
+
+visualization/src/Renderer.s: visualization/src/Renderer.cpp.s
+.PHONY : visualization/src/Renderer.s
+
+# target to generate assembly for a file
+visualization/src/Renderer.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/visualization/src/Renderer.cpp.s
+.PHONY : visualization/src/Renderer.cpp.s
+
 visualization/src/main.o: visualization/src/main.cpp.o
 .PHONY : visualization/src/main.o
 
@@ -243,6 +267,9 @@ help:
 	@echo "... simulator-core/src/GridMap.o"
 	@echo "... simulator-core/src/GridMap.i"
 	@echo "... simulator-core/src/GridMap.s"
+	@echo "... visualization/src/Renderer.o"
+	@echo "... visualization/src/Renderer.i"
+	@echo "... visualization/src/Renderer.s"
 	@echo "... visualization/src/main.o"
 	@echo "... visualization/src/main.i"
 	@echo "... visualization/src/main.s"

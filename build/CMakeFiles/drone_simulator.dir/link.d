@@ -3,6 +3,7 @@ drone_simulator: \
   /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o \
   /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o \
   CMakeFiles/drone_simulator.dir/visualization/src/main.cpp.o \
+  CMakeFiles/drone_simulator.dir/visualization/src/Renderer.cpp.o \
   CMakeFiles/drone_simulator.dir/simulator-core/src/GridMap.cpp.o \
   CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.o \
   CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.o \
@@ -73,6 +74,8 @@ drone_simulator: \
 /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o:
 
 CMakeFiles/drone_simulator.dir/visualization/src/main.cpp.o:
+
+CMakeFiles/drone_simulator.dir/visualization/src/Renderer.cpp.o:
 
 CMakeFiles/drone_simulator.dir/simulator-core/src/GridMap.cpp.o:
 

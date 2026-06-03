@@ -85,12 +85,12 @@ clean: CMakeFiles/drone_simulator.dir/clean
 CMakeFiles/drone_simulator.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/csampron/projects/drone-swarm-simulator/build/CMakeFiles --progress-num=1,2,3,4,5 "Built target drone_simulator"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/csampron/projects/drone-swarm-simulator/build/CMakeFiles --progress-num=1,2,3,4,5,6 "Built target drone_simulator"
 .PHONY : CMakeFiles/drone_simulator.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/drone_simulator.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/csampron/projects/drone-swarm-simulator/build/CMakeFiles 5
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/csampron/projects/drone-swarm-simulator/build/CMakeFiles 6
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/drone_simulator.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/csampron/projects/drone-swarm-simulator/build/CMakeFiles 0
 .PHONY : CMakeFiles/drone_simulator.dir/rule
@@ -102,7 +102,7 @@ drone_simulator: CMakeFiles/drone_simulator.dir/rule
 # codegen rule for target.
 CMakeFiles/drone_simulator.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/csampron/projects/drone-swarm-simulator/build/CMakeFiles --progress-num=1,2,3,4,5 "Finished codegen for target drone_simulator"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/csampron/projects/drone-swarm-simulator/build/CMakeFiles --progress-num=1,2,3,4,5,6 "Finished codegen for target drone_simulator"
 .PHONY : CMakeFiles/drone_simulator.dir/codegen
 
 # clean rule for target.

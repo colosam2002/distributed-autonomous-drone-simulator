@@ -268,4 +268,5 @@ CMakeFiles/drone_simulator.dir/visualization/src/main.cpp.o: \
  /home/csampron/projects/drone-swarm-simulator/simulator-core/include/Position.hpp \
  /home/csampron/projects/drone-swarm-simulator/simulator-core/include/Drone.hpp \
  /home/csampron/projects/drone-swarm-simulator/simulator-core/include/Velocity.hpp \
- /home/csampron/projects/drone-swarm-simulator/simulator-core/include/Battery.hpp
+ /home/csampron/projects/drone-swarm-simulator/simulator-core/include/Battery.hpp \
+ /home/csampron/projects/drone-swarm-simulator/visualization/include/Renderer.hpp
