@@ -129,6 +129,54 @@ drone_simulator/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/build
 .PHONY : drone_simulator/fast
 
+simulator-core/src/Battery.o: simulator-core/src/Battery.cpp.o
+.PHONY : simulator-core/src/Battery.o
+
+# target to build an object file
+simulator-core/src/Battery.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.o
+.PHONY : simulator-core/src/Battery.cpp.o
+
+simulator-core/src/Battery.i: simulator-core/src/Battery.cpp.i
+.PHONY : simulator-core/src/Battery.i
+
+# target to preprocess a source file
+simulator-core/src/Battery.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.i
+.PHONY : simulator-core/src/Battery.cpp.i
+
+simulator-core/src/Battery.s: simulator-core/src/Battery.cpp.s
+.PHONY : simulator-core/src/Battery.s
+
+# target to generate assembly for a file
+simulator-core/src/Battery.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.s
+.PHONY : simulator-core/src/Battery.cpp.s
+
+simulator-core/src/Drone.o: simulator-core/src/Drone.cpp.o
+.PHONY : simulator-core/src/Drone.o
+
+# target to build an object file
+simulator-core/src/Drone.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.o
+.PHONY : simulator-core/src/Drone.cpp.o
+
+simulator-core/src/Drone.i: simulator-core/src/Drone.cpp.i
+.PHONY : simulator-core/src/Drone.i
+
+# target to preprocess a source file
+simulator-core/src/Drone.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.i
+.PHONY : simulator-core/src/Drone.cpp.i
+
+simulator-core/src/Drone.s: simulator-core/src/Drone.cpp.s
+.PHONY : simulator-core/src/Drone.s
+
+# target to generate assembly for a file
+simulator-core/src/Drone.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/drone_simulator.dir/build.make CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.s
+.PHONY : simulator-core/src/Drone.cpp.s
+
 simulator-core/src/GridMap.o: simulator-core/src/GridMap.cpp.o
 .PHONY : simulator-core/src/GridMap.o
 
@@ -186,6 +234,12 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... drone_simulator"
+	@echo "... simulator-core/src/Battery.o"
+	@echo "... simulator-core/src/Battery.i"
+	@echo "... simulator-core/src/Battery.s"
+	@echo "... simulator-core/src/Drone.o"
+	@echo "... simulator-core/src/Drone.i"
+	@echo "... simulator-core/src/Drone.s"
 	@echo "... simulator-core/src/GridMap.o"
 	@echo "... simulator-core/src/GridMap.i"
 	@echo "... simulator-core/src/GridMap.s"

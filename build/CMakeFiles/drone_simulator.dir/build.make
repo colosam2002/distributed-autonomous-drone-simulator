@@ -100,23 +100,55 @@ CMakeFiles/drone_simulator.dir/simulator-core/src/GridMap.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/drone_simulator.dir/simulator-core/src/GridMap.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/csampron/projects/drone-swarm-simulator/simulator-core/src/GridMap.cpp -o CMakeFiles/drone_simulator.dir/simulator-core/src/GridMap.cpp.s
 
+CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.o: CMakeFiles/drone_simulator.dir/flags.make
+CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.o: /home/csampron/projects/drone-swarm-simulator/simulator-core/src/Battery.cpp
+CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.o: CMakeFiles/drone_simulator.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/csampron/projects/drone-swarm-simulator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.o -MF CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.o.d -o CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.o -c /home/csampron/projects/drone-swarm-simulator/simulator-core/src/Battery.cpp
+
+CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/csampron/projects/drone-swarm-simulator/simulator-core/src/Battery.cpp > CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.i
+
+CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/csampron/projects/drone-swarm-simulator/simulator-core/src/Battery.cpp -o CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.s
+
+CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.o: CMakeFiles/drone_simulator.dir/flags.make
+CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.o: /home/csampron/projects/drone-swarm-simulator/simulator-core/src/Drone.cpp
+CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.o: CMakeFiles/drone_simulator.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/csampron/projects/drone-swarm-simulator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.o -MF CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.o.d -o CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.o -c /home/csampron/projects/drone-swarm-simulator/simulator-core/src/Drone.cpp
+
+CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/csampron/projects/drone-swarm-simulator/simulator-core/src/Drone.cpp > CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.i
+
+CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/csampron/projects/drone-swarm-simulator/simulator-core/src/Drone.cpp -o CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.s
+
 # Object files for target drone_simulator
 drone_simulator_OBJECTS = \
 "CMakeFiles/drone_simulator.dir/visualization/src/main.cpp.o" \
-"CMakeFiles/drone_simulator.dir/simulator-core/src/GridMap.cpp.o"
+"CMakeFiles/drone_simulator.dir/simulator-core/src/GridMap.cpp.o" \
+"CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.o" \
+"CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.o"
 
 # External object files for target drone_simulator
 drone_simulator_EXTERNAL_OBJECTS =
 
 drone_simulator: CMakeFiles/drone_simulator.dir/visualization/src/main.cpp.o
 drone_simulator: CMakeFiles/drone_simulator.dir/simulator-core/src/GridMap.cpp.o
+drone_simulator: CMakeFiles/drone_simulator.dir/simulator-core/src/Battery.cpp.o
+drone_simulator: CMakeFiles/drone_simulator.dir/simulator-core/src/Drone.cpp.o
 drone_simulator: CMakeFiles/drone_simulator.dir/build.make
 drone_simulator: CMakeFiles/drone_simulator.dir/compiler_depend.ts
 drone_simulator: /usr/lib/x86_64-linux-gnu/libsfml-graphics.so.3.0.2
 drone_simulator: /usr/lib/x86_64-linux-gnu/libsfml-window.so.3.0.2
 drone_simulator: /usr/lib/x86_64-linux-gnu/libsfml-system.so.3.0.2
 drone_simulator: CMakeFiles/drone_simulator.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/csampron/projects/drone-swarm-simulator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable drone_simulator"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/csampron/projects/drone-swarm-simulator/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable drone_simulator"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/drone_simulator.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

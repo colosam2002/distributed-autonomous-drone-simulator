@@ -265,4 +265,7 @@ CMakeFiles/drone_simulator.dir/visualization/src/main.cpp.o: \
  /usr/include/SFML/System/MemoryInputStream.hpp \
  /usr/include/SFML/System/Sleep.hpp \
  /home/csampron/projects/drone-swarm-simulator/simulator-core/include/GridMap.hpp \
- /home/csampron/projects/drone-swarm-simulator/simulator-core/include/Position.hpp
+ /home/csampron/projects/drone-swarm-simulator/simulator-core/include/Position.hpp \
+ /home/csampron/projects/drone-swarm-simulator/simulator-core/include/Drone.hpp \
+ /home/csampron/projects/drone-swarm-simulator/simulator-core/include/Velocity.hpp \
+ /home/csampron/projects/drone-swarm-simulator/simulator-core/include/Battery.hpp

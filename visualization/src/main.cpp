@@ -1,6 +1,8 @@
 #include <SFML/Graphics.hpp>
 #include <optional>
+
 #include "GridMap.hpp"
+#include "Drone.hpp"
 
 int main()
 {
@@ -24,6 +26,13 @@ int main()
     // Target
     map.set_target({22, 15});
 
+    // Drone
+    Drone drone(
+        Position{2, 2},
+        Velocity{0, 0},
+        Battery{100.0, 1.0}
+    );
+
     sf::RenderWindow window(
         sf::VideoMode({
             static_cast<unsigned int>(map_width * cell_size),
@@ -46,6 +55,7 @@ int main()
 
         window.clear(sf::Color(25, 25, 25));
 
+        // Draw map
         for (int y = 0; y < map.get_height(); ++y)
         {
             for (int x = 0; x < map.get_width(); ++x)
@@ -82,6 +92,21 @@ int main()
                 window.draw(cell);
             }
         }
+
+        // Draw drone
+        Position drone_pos = drone.get_position();
+
+        sf::CircleShape drone_shape(static_cast<float>(cell_size) * 0.35f);
+        drone_shape.setFillColor(sf::Color(80, 140, 255));
+
+        drone_shape.setPosition(
+            sf::Vector2f(
+                static_cast<float>(drone_pos.x * cell_size) + cell_size * 0.15f,
+                static_cast<float>(drone_pos.y * cell_size) + cell_size * 0.15f
+            )
+        );
+
+        window.draw(drone_shape);
 
         window.display();
     }
